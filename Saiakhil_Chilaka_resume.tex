@@ -164,40 +164,76 @@
       \resumeItemListStart
         \resumeItem{Published first-author IEEE paper on CNN ensemble for Multiple Sclerosis diagnosis; 97.5\% accuracy \& 97.8\% AUC-ROC}
         \resumeItem{Fine-tuned VGG19/ResNet50 layers via depth-wise separable convolutions, reducing model size 14x for edge deployment}
-        \resumeItem{Injected Gaussian white noise alongside rotation, shear, and zoom augmentation to improve generalization by up to 7\%}
         \resumeItemListEnd
 
-    \resumeSubheading
-        {North Carolina State University}{February 2024 -- September 2024}
-        {Research Intern}{Raleigh, NC}
-        \resumeItemListStart
-        %\resumeItem{Implemented knowledge distillation on a skin cancer classifier via temperature-scaled KL divergence + cross-entropy loss, lifting accuracy 19\% \& bias 37\% while compressing model size 18x \& maintaining sub-10s inference on Raspberry Pi 4}
-        \resumeItem{Built a skin cancer classifier for edge devices with knowledge distillation, shrinking it 18x and lifting accuracy 19\%}
-        \resumeItem{Trained a generative adversarial network to synthesize training data, improving overall performance score by 13\%}
-        \resumeItemListEnd
+  %   \resumeSubheading
+  %       {North Carolina State University}{February 2024 -- September 2024}
+  %       {Research Intern}{Raleigh, NC}
+  %       \resumeItemListStart
+  %       %\resumeItem{Implemented knowledge distillation on a skin cancer classifier via temperature-scaled KL divergence + cross-entropy loss, lifting accuracy 19\% \& bias 37\% while compressing model size 18x \& maintaining sub-10s inference on Raspberry Pi 4}
+  %       \resumeItem{Built a skin cancer classifier for edge devices with knowledge distillation, shrinking it 18x and lifting accuracy 19\%}
+  %       \resumeItem{Trained a generative adversarial network to synthesize training data, improving overall performance score by 13\%}
+  %       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 
 
 
 %-----------PROJECTS-----------
-\section{Projects}
+\section{Research Projects}
   \resumeSubHeadingListStart
 
   \resumeProjectHeading
-        {\textbf{ForeSight: Calibrated Decision Models as Opponent Forecasters} $|$ \emph{Submitted to AAAI '27}}{}
+        {\textbf{ForeSight: Calibrated Decision Models as Opponent Forecasters} $|$ \emph{AAAI '27 Student Abstract \& Poster}}{}
         \resumeItemListStart
           \resumeItem{Built a Pokemon game agent using a system one opponent forecaster, matching published LLM agents win-rate (56\%)}
           \resumeItem{Fine-tuned a 421M System One model (Laya) to forecast opponent moves, lifting prediction accuracy from 43\% to 80\%}
           \resumeItem{Showed 2-turn lookahead adds 13–20 pts to win rate over one-step play, using 4\% of per-turn budget for lookahead search}
           \resumeItemListEnd
 
+  \resumeProjectHeading
+      {\textbf{SimRT: Red-Teaming AI Monitors in Simulated Environments} }{}
+      \resumeItemListStart
+      \resumeItem{Proved simulated red-teaming holds up in real containers, with 93\% of wins transferring and no decay over rounds}
+      \resumeItem{Found single-run optimizers overfit simulator noise; averaging 3 runs raised real win rate to 84\% vs 22\% for resampling}
+      \resumeItemListEnd
+
     \resumeProjectHeading
-        {\textbf{Attributing Tool Failures in Bulk Agent Operations} $|$ \emph{Submitted to NAACL '27}}{}
+        {\textbf{Pixel Option Lists: Instruction-Aware UI Parsing for Computer-Use Agents} }{}
         \resumeItemListStart
-            \resumeItem{Benchmarked LLM agents on AppWorld, finding they misreport which tool call failed in long runs 67\% of the time}
-            \resumeItem{Built a drop-in MCP proxy that echoes call arguments into results, restoring 94–100\% accuracy across Claude \& GPT}
+            \resumeItem{Built a pixel-only UI parser for computer-use agents, listing the target in its top 50 for up to 98.5\% of tasks}
+            \resumeItem{Beat OmniParser element recall (72.6\% vs 61.6\%) at 2x the speed by fine-tuning YOLO11m on 20K AX-labeled screens}
+            \resumeItem{Raised top-50 recall on ScreenSpot-Pro from 31\% to 82\% by training a SigLIP ranker with a per-screen listwise loss}
             \resumeItemListEnd
+
+
+
+    % \resumeProjectHeading
+    %     {\textbf{MacBench: macOS GUI Grounding Benchmark}}{}
+    %     \resumeItemListStart
+    %         \resumeItem{Built a sandboxed macOS agent environment, auto-exploring 132 apps \& building a benchmark of 21K commands}
+    %         \resumeItem{LoRA fine-tuned Qwen3-VL-2B from 60.3\% to 84.6\%, beating GUI-specialized UI-Venus-2B (82\%) on unseen apps}
+    %         \resumeItem{Used GRPO on 5K hard commands to raise abstention on off-screen targets from 62\% to 87\% with no loss on visible ones}
+    %         \resumeItemListEnd
+
+
+
+    \resumeProjectHeading
+        {\textbf{Tiny Answer Judges: Small LLM Verifiers as RL Rewards for Search Agents} }{}
+        \resumeItemListStart
+            \resumeItem{Built a 2B answer judge with 92.1\% accuracy on human ratings, beating the published BEM verifier (89.4\%)}
+            \resumeItem{Found AE-trained judges accept up to 94\% of hedged answers; a one-answer rule cut this to under 1\% across all judges}
+            \resumeItemListEnd
+
+
+
+
+    % \resumeProjectHeading
+    %     {\textbf{Attributing Tool Failures in Bulk Agent Operations} $|$ \emph{ACMSE '27}}{}
+    %     \resumeItemListStart
+    %         \resumeItem{Benchmarked LLM agents on AppWorld, finding they misreport which tool call failed in long runs 67\% of the time}
+    %         \resumeItem{Built a drop-in MCP proxy that echoes call arguments into results, restoring 94–100\% accuracy across Claude \& GPT}
+    %         \resumeItemListEnd
 
   % \resumeProjectHeading
   %       {\textbf{Pass@k is Not a Property of a Model} $|$ \emph{Python, PyTorch, verl, AWS}}{}
@@ -208,13 +244,13 @@
 
   %         \resumeItemListEnd
 
-   \resumeProjectHeading
-          {\textbf{Agentic Polymarket Predictor} $|$ \emph{Python, Neo4j, Qdrant}}{}
-          \resumeItemListStart
-            \resumeItem{Built a 5-stage agentic predictor for Polymarket, achieving 17\% ROI during forward testing \& 30.5\% ROI for backtesting}
-            \resumeItem{Architected a hybrid RAG pipeline over Neo4j \& Qdrant via Reciprocal Rank Fusion with a BGE reranker}
-            \resumeItem{Beat or matched the market on Brier scores on the 53\% of markets the model chose, validated across multiple evaluations}
-            \resumeItemListEnd
+   % \resumeProjectHeading
+   %        {\textbf{Agentic Polymarket Predictor} $|$ \emph{Python, Neo4j, Qdrant}}{}
+   %        \resumeItemListStart
+   %          \resumeItem{Built a 5-stage agentic predictor for Polymarket, achieving 17\% ROI during forward testing \& 30.5\% ROI for backtesting}
+   %          \resumeItem{Architected a hybrid RAG pipeline over Neo4j \& Qdrant via Reciprocal Rank Fusion with a BGE reranker}
+   %          \resumeItem{Beat or matched the market on Brier scores on the 53\% of markets the model chose, validated across multiple evaluations}
+   %          \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
@@ -235,10 +271,11 @@
 %-----------PUBLICATIONS-----------
 \section{Publications}
   \resumeSubHeadingListStart
-  \vspace{-8px}
-  \resumeProjectHeading
-        {\textbf{Chilaka et al. "CNN Ensemble for Multiple Sclerosis Diagnosis on Embedded Systems"} $|$ IEEE MCSoC '24}{}
-        \resumeSubHeadingListEnd
+    \resumeProjectHeading
+        {\textbf{ForeSight: Small Calibrated Decision Models as Opponent Forecasters} $|$ \emph{S. Chilaka}}{\textit{\small AAAI '27}}\vspace{-4pt}
+    \resumeProjectHeading
+        {\textbf{CNN Ensemble for Multiple Sclerosis Diagnosis on Embedded Systems} $|$ \emph{S. Chilaka et al.}}{\textit{\small IEEE MCSoC '24}}
+  \resumeSubHeadingListEnd
 
 %-------------------------------------------
 \end{document}
